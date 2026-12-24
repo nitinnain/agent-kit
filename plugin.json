@@ -1,0 +1,16 @@
+{
+  "name": "agentkit",
+  "displayName": "AgentKit",
+  "description": "Lean AI-DLC skills for small software teams",
+  "version": "0.1.0",
+  "author": { "name": "Nitin Nain", "url": "https://github.com/nitinnain" },
+  "homepage": "https://agentkit.nitinnain.com",
+  "repository": "https://github.com/nitinnain/agent-kit",
+  "license": "MIT",
+  "keywords": ["skills", "agents", "plan", "build", "spec", "tdd", "review", "ship"],
+  "suggestedPrompts": [
+    "Initialize a lean AGENTS.md for this repo",
+    "Plan a new feature with verifiable tasks",
+    "Build the next unchecked task in the plan"
+  ]
+}
