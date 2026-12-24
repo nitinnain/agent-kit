@@ -10,8 +10,9 @@ description: Runs a lean bug-fix loop for small, well-scoped bugs without creati
 
 2. Fix:
    - Apply the minimal root cause fix without speculative refactoring or unrelated edits.
-   If two consecutive fix attempts fail without clear progress, stop, preserve
-   the failure output and present hypotheses instead of guessing.
+   - Commit as `fix: `
+   - if fix belongs to an active feature addd one Log line in plan.md
+   - If two consecutive fix attempts fail without clear progress, stop, preserve the failure output and present hypotheses instead of guessing.
 
 3. Verify & Report:
    - Re-run the reproduction test plus the repo's relevant lint, typecheck, and targeted test suite.

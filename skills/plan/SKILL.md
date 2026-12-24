@@ -6,12 +6,13 @@ description: Use when starting  multiple tasks or multi-session feature whose re
 
 1. Discover Context:
    - Read the repo's `AGENTS.md` and `CONTEXT.md` sections, `docs/adr/` (if present).
-   - Pick the next `<ID>` ID from `features/` directories and git history (`F001` if none. Never overwrite an existing feature folder).
+   - If a ticket-tracker is configured, pick requirements from that, otherwise pick the next `<ID>` ID from `features/` directories and git history (`F001` if none. Never overwrite an existing feature folder).
    - Surface the riskiest unknowns and schedule them eaerly, before dependent tasks.
 
 2. Clarify Contract (if needed):
    - Ask 2–5 sharp questions only if material ambiguities remain (e.g., API/schema, auth, UX states, target platforms).
    - If told to proceed, record explicit assumptions in `plan.md`.
+   - If the feature spans unrelated subsystems, suggest splitting it into 2-3 independently shippably vertical cards.
 
 3. Write (`features/<ID>-<slug>/`):
    - `brief.md`: original prompt and clarified requirements.

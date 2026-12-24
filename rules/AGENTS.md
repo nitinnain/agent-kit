@@ -21,4 +21,4 @@ plus `status` and `pr-fix`); use `fix` to work directly on small fixes.
 - Native & existing first: Prefer language/platform standard libraries and existing project dependencies; ask before adding new packages.
 - Keep logic cohesive: Keep related helpers co-located until a file becomes unwieldy.
 - Honest Verification: Discover checks from `AGENTS.md`, `CONTEXT.md`, or repo manifests. Report each check as `PASS`, `FAIL`, or `NOT RUN` (with reason). Never imply a skipped or failed check passed.
-- Authorization Gates: workflow skills authorize only their documented local checks. Never create/switch branches or worktrees, commit, push, open/update/merge PRs, post PR replies, or deploy without explicit user direction.
+- Authorization Gates: workflow skills authorize only their documented local checks. Never create/switch/delete branches or worktrees, commit, push, open/update/merge PRs, post PR replies, update tracker tickets, or deploy without explicit user direction.
